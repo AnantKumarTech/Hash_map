@@ -14,11 +14,11 @@ int main()
     set.insert(50);
     set.insert(60);
     cout<<set.size()<<endl;
-    cout<<(set.find(90)!=set.end())<<endl;
+    cout << (set.find(90) != set.end()) << endl; // if (st.contains(90))
     set.erase(60);
     cout << set.size() << endl;
     cout << (set.find(90) != set.end()) << endl;
     for(int ele:set){
         cout<<ele<<" ";
-        }
+    }
 }
